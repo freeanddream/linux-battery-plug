@@ -1,0 +1,10 @@
+[Unit]
+Description=2분마다 배터리 잔량 점검 후 스마트 플러그 자동 제어
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=2min
+Unit=battery-plug.service
+
+[Install]
+WantedBy=timers.target

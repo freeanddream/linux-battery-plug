@@ -1,0 +1,7 @@
+[Unit]
+Description=노트북 배터리 잔량 기반 스마트 플러그 자동 충전 제어
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/battery-plug check
